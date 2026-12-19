@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keys_desc">Hold Volume Up and Volume Down together to open Vivi. This service only reads the two volume keys and nothing else on the screen.</string>
+</resources>
